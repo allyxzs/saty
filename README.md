@@ -1,58 +1,62 @@
 <div align="center">
-  <img src="assets/saty-logo.png" alt="Saturno dourado com seu sistema de anéis" width="190" />
+  <img src="assets/saty-logo.png" alt="Saturno dourado com seu sistema de anéis" width="175" />
   <h1>Saty — Saturn Ring Explorer</h1>
-  <p><strong>Explore a dança dos anéis e as estações do gigante dourado.</strong></p>
-  <p>Uma experiência interativa para observar a abertura aparente dos anéis de Saturno e conhecer algumas de suas luas.</p>
-  <p><img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-6.x-9B5DE5?style=flat-square&logo=vite&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/release-v1.0.0-EDBD79?style=flat-square" alt="Versão 1.0.0" /></p>
+  <p><strong>Um laboratório visual para acompanhar as estações e os anéis de Saturno.</strong></p>
+  <p>Explore a abertura dos anéis, encontre a Divisão de Cassini e conheça algumas das luas do planeta.</p>
+  <p><img src="https://img.shields.io/badge/release-v1.1.0-EDBD79?style=flat-square" alt="Versão 1.1.0" /> <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-6.x-9B5DE5?style=flat-square&logo=vite&logoColor=white" alt="Vite" /></p>
 </div>
 
-<p align="center"><img src="assets/saty-preview.png" alt="Prévia da interface do Saty" width="920" /></p>
+<p align="center"><img src="assets/saty-preview.png" alt="Prévia do Saty: Saturno em destaque sobre um fundo espacial" width="900" /></p>
 
-> Mais um destino na família Sunny: um laboratório visual para descobrir Saturno e seus anéis.
+<p align="center"><img src="assets/saty-rings.gif" alt="O simulador mostra os anéis de Saturno abrindo e ficando de perfil ao longo do ciclo orbital" width="900" /></p>
 
-## Conheça o Saty
+## Saturno muda de perspectiva
 
-Saty é um explorador planetário interativo. Use o simulador para acompanhar uma representação simplificada da inclinação aparente dos anéis ao longo de um ano saturniano. Veja os anéis ficarem quase de perfil e voltarem a se abrir. Depois, explore informações sobre Titã, Encélado e Reia.
+Saty é um explorador interativo de Saturno e seu sistema de anéis. Avance pelo ano saturniano para observar a abertura aparente mudar: os anéis se abrem, ficam quase de perfil no equinócio e tornam a abrir do lado oposto. Depois, descubra a estrutura dos anéis e conheça Titã, Encélado e Reia.
 
-## O que você pode explorar
+## Novidades da versão 1.1.0
 
-- **Ciclo orbital:** avance o controle pelo ano de Saturno ou reproduza e pause a animação.
-- **Abertura dos anéis:** veja a inclinação aparente variar entre 0° e 26,73°.
-- **Divisão de Cassini:** localize a lacuna que separa os anéis A e B.
-- **Luas de Saturno:** selecione Titã, Encélado ou Reia para ver informações sobre cada mundo.
-- **Design responsivo:** interface adaptada para telas grandes e pequenas, sem backend ou serviços externos em tempo de execução.
+- Controles de reprodução com velocidades de **0,5×, 1× e 2×**.
+- Botão para voltar ao início do ciclo orbital.
+- Marcos interativos para saltar entre solstícios e equinócios.
+- Guia expansível com a ordem das regiões: **D, C, B, Divisão de Cassini, A, F, G e E**.
+- GIF refeito para mostrar a variação dos anéis, o ângulo e o progresso orbital.
 
-<p align="center"><img src="assets/saty-rings.gif" alt="Animação da abertura e do fechamento aparente dos anéis de Saturno" width="860" /></p>
+## Como explorar
 
-## Como funciona a simulação
+1. Abra **Laboratório de anéis**.
+2. Arraste o controle ou selecione um marco de solstício/equinócio.
+3. Compare o ângulo aparente e o estado sazonal.
+4. Use **Reproduzir**, escolha a velocidade e pause quando quiser.
+5. Expanda **Conheça as regiões do sistema de anéis** para ver onde fica a Divisão de Cassini.
+6. Na seção **As luas**, selecione Titã, Encélado ou Reia para ler suas características.
 
-Saturno leva aproximadamente 29,4 anos terrestres para completar uma órbita ao redor do Sol. Com o eixo inclinado em cerca de 26,73°, a orientação dos anéis muda em relação ao Sol e à Terra. Os anéis ficam quase de perfil duas vezes por órbita.
+## O modelo
 
-Para demonstrar essa variação, o Saty usa uma curva cossenoidal simplificada ao longo do ciclo:
+Saturno leva cerca de 29,4 anos terrestres para dar uma volta ao redor do Sol e tem o eixo inclinado em aproximadamente 26,73°. Para ilustrar a mudança sazonal, o Saty usa uma curva simplificada:
 
 ```text
 inclinação assinada = 26,73° × cos(2π × ano / 29,4)
 abertura visual = |inclinação assinada|
 ```
 
-A visualização é esquemática, sem escala e não representa uma efeméride ou uma previsão observacional exata. Ela ilustra como o ângulo dos anéis muda no decorrer das estações de Saturno.
+Essa aproximação cria dois momentos de anéis quase de perfil a cada ciclo. O diagrama é **esquemático e sem escala**: não é uma efeméride e não calcula a perspectiva real da Terra em uma data específica.
 
-## Fatos de referência
+## Referências
 
 | Característica | Valor aproximado |
 | --- | ---: |
-| Duração do ano saturniano | 29,4 anos terrestres |
-| Inclinação do eixo | 26,73° |
-| Duração de cada estação | Mais de 7 anos terrestres |
-| Rotação de Saturno | Cerca de 10,7 horas |
-| Espessura típica dos anéis principais | Cerca de 10 metros |
+| Ano de Saturno | 29,4 anos terrestres |
+| Inclinação axial | 26,73° |
+| Rotação | 10,7 horas |
+| Espessura típica dos anéis principais | 10 metros |
 | Divisão de Cassini | Lacuna entre os anéis B e A |
 
-As referências principais são [NASA — Saturn Facts](https://science.nasa.gov/saturn/facts/) e [NASA — Saturn’s Rings](https://science.nasa.gov/mission/cassini/science/rings/). As características das luas foram resumidas a partir das páginas da NASA sobre [Titã](https://science.nasa.gov/saturn/moons/titan/facts/) e da missão Cassini em [Encélado](https://science.nasa.gov/mission/cassini/science/overview/).
+Fontes: [NASA — Saturn Facts](https://science.nasa.gov/saturn/facts/), [NASA — Saturn’s Rings](https://science.nasa.gov/mission/cassini/science/rings/), [NASA — fatos sobre Titã](https://science.nasa.gov/saturn/moons/titan/facts/) e [NASA — missão Cassini](https://science.nasa.gov/mission/cassini/science/overview/).
 
 ## Tecnologia
 
-**TypeScript + Vite** é uma escolha adequada para o Saty: deixa os cálculos da simulação explícitos e tipados, mantém a experiência rápida e produz um app estático leve. A interação funciona no próprio navegador.
+O app usa **TypeScript + Vite**. A tipagem deixa o modelo do ciclo explícito e o Vite gera uma aplicação estática leve. A simulação funciona no próprio navegador e não depende de backend ou chave de API.
 
 ## Executar localmente
 
@@ -63,20 +67,20 @@ npm install
 npm run dev
 ```
 
-Para gerar e visualizar a versão de produção:
+Build e pré-visualização de produção:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Estrutura do projeto
+## Estrutura
 
 ```text
 Saty/
-├── assets/          # Logo, prévia e GIF da simulação
+├── assets/          # Logo, prévia e GIF do ciclo orbital
 ├── src/
-│   ├── main.ts      # Modelo do ciclo e painel das luas
+│   ├── main.ts      # Simulação, controles e fichas das luas
 │   └── style.css    # Identidade visual responsiva
 ├── index.html
 ├── package.json
@@ -85,7 +89,7 @@ Saty/
 
 ## Acessibilidade e privacidade
 
-O controle do ciclo usa um slider nativo rotulado, os botões de animação comunicam seu estado e as animações decorativas respeitam a preferência por movimento reduzido. O app não coleta nem envia dados pessoais.
+Os controles são nativos e rotulados; os marcos orbitais podem ser acessados pelo teclado. A animação decorativa respeita a preferência de movimento reduzido, e a animação do simulador só começa quando acionada. O Saty não coleta nem envia dados pessoais.
 
 ---
 
